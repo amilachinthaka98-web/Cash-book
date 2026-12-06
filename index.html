@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="si"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#ffffff"><title>මගේ මුදල්</title><link rel="icon" href="data:,">
+<!DOCTYPE html><html lang="si"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#ffffff"><title>මගේ මුදල්</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b4f46'/%3E%3Cstop offset='1' stop-color='%2316a34a'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fde047'/%3E%3Cstop offset='1' stop-color='%23d97706'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Crect x='132' y='176' width='232' height='180' rx='32' fill='%23ccfbf1'/%3E%3Ccircle cx='286' cy='176' r='54' fill='url(%23c)'/%3E%3Ccircle cx='286' cy='176' r='41' fill='none' stroke='%23fef9c3' stroke-width='3' opacity='.8'/%3E%3Cpath d='M266 188l13-13 8 8 17-19m0 0h-11m11 0v11' fill='none' stroke='%2378350f' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='120' y='198' width='256' height='188' rx='34' fill='%23ffffff'/%3E%3Crect x='152' y='244' width='84' height='12' rx='6' fill='%2399f6e4'/%3E%3Crect x='152' y='270' width='52' height='10' rx='5' fill='%23e2e8f0'/%3E%3Crect x='306' y='258' width='86' height='68' rx='20' fill='%230f5f55'/%3E%3Ccircle cx='336' cy='292' r='11' fill='%232dd4bf'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f2f6f1;--cd:#fff;--tx:#13251b;--mu:#62736a;--bd:#dfe8e1;--g:#15803d;--r:#dc2626;--b:#0f5f55;--ac:#0f5f55;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
@@ -28,7 +28,7 @@ nav button{flex:1;border:0;background:none;color:var(--mu);padding:9px 1px;font-
 .ov{position:fixed;inset:0;background:#0009;display:flex;align-items:flex-end;justify-content:center;z-index:9}
 .md{background:var(--bg);width:100%;max-width:560px;max-height:92%;overflow:auto;border-radius:20px 20px 0 0;padding:16px}
 @media(min-width:600px){.ov{align-items:center}.md{border-radius:20px}}
-.cg{display:flex;flex-wrap:wrap;gap:6px}.cc{border:2px solid var(--bd);background:var(--cd);color:var(--tx);border-radius:12px;padding:6px 10px;font-size:13px}.cc.on{border-color:var(--ac)}
+.cg{display:flex;flex-wrap:wrap;gap:6px}.cc{border:2px solid var(--bd);background:var(--cd);color:var(--tx);border-radius:12px;padding:6px 10px;font-size:13px}.cc.on{border-color:var(--ac);background:var(--ac);color:var(--on)}
 .em{width:40px;height:40px;font-size:21px;border:2px solid var(--bd);background:var(--cd);border-radius:10px;padding:0}.em.on{border-color:var(--ac)}
 .err{color:var(--r);font-size:13px;min-height:20px}.leg{display:flex;align-items:center;gap:8px;font-size:13px;padding:3px 0}.leg i{width:11px;height:11px;border-radius:3px;flex:none}
 svg{width:100%;height:auto;display:block}.ov2{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;text-align:right;border-bottom:1px solid var(--bd)}td:first-child,th:first-child{text-align:left}
@@ -77,8 +77,10 @@ const TR={
   shiftsCnt:'ශිප්ට් ගණන',totAmt:'මුළු මුදල',foodHostel:'කෑම + හොස්ටල්',wkIncome:'සතියේ ආදායම',
   payDay:'පඩිය ලැබෙන දිනය (බ්‍රහස්පතින්දා)',dailyDet:'දිනපතා විස්තර',
   tapHint:'(ඇතුළත් කිරීමට / වෙනස් කිරීමට ස්පර්ශ කරන්න)',shiftLbl:'ශිප්ට්',notEntered:'ඇතුළත් කර නැත',
+  shPickLbl:'වැඩ කළ ශිප්ට් තෝරන්න (Tap කරන්න)',
+  sh_m:'☀️ උදේ (6:00 – 2:00)',sh_e:'🌤️ දවල් (2:00 – 10:00)',sh_n:'🌙 රෑ (10:00 – 6:00)',
   foodLbl:'කෑම',hostelLbl:'හොස්ටල්',totShort:'මුළු',addTodayWork:'＋ අද දවසේ වැඩ ඇතුළත් කරන්න',
-  payPerShift:'ශිප්ට් එකකට ගෙවීම',pastWks:'පසුගිය සති',editWork:'වැඩ විස්තර සංස්කරණය',dayWork:'දවසේ වැඩ විස්තර',
+  payPerShift:'ශිප්ට් එකකට ගෙවීම',pastWks:'සතිපතා සාරාංශය',editWork:'වැඩ විස්තර සංස්කරණය',dayWork:'දවසේ වැඩ විස්තර',
   foodCost:'කෑම වියදම (රු.)',hostelCost:'හොස්ටල් වියදම (රු.)',dayNet:'දවසේ ආදායම',
   errDate:'වලංගු දිනයක් තෝරන්න',errShifts:'ශිප්ට් ගණන ඇතුළත් කරන්න',errNegCost:'වියදම් 0 ට අඩු විය නොහැක',
   delDayQ:'මෙම දිනය මකන්නද?',amtRs:'මුදල (රු.)',rateHint:'අලුතින් ඇතුළත් කරන දිනවලට පමණක් බලපායි.',
@@ -157,8 +159,10 @@ const TR={
   shiftsCnt:'ஷிப்ட் எண்ணிக்கை',totAmt:'மொத்தத் தொகை',foodHostel:'உணவு + விடுதி',wkIncome:'வார வருமானம்',
   payDay:'சம்பள நாள் (வியாழன்)',dailyDet:'தினசரி விவரங்கள்',
   tapHint:'(சேர்க்க / மாற்ற தட்டவும்)',shiftLbl:'ஷிப்ட்',notEntered:'சேர்க்கப்படவில்லை',
+  shPickLbl:'வேலை செய்த ஷிப்ட்டைத் தேர்ந்தெடுக்கவும்',
+  sh_m:'☀️ காலை (6:00 – 2:00)',sh_e:'🌤️ மாலை (2:00 – 10:00)',sh_n:'🌙 இரவு (10:00 – 6:00)',
   foodLbl:'உணவு',hostelLbl:'விடுதி',totShort:'மொத்தம்',addTodayWork:'＋ இன்றைய வேலையைச் சேர்க்க',
-  payPerShift:'ஒரு ஷிப்ட்டுக்கான கட்டணம்',pastWks:'கடந்த வாரங்கள்',editWork:'வேலை விவரம் திருத்து',dayWork:'நாளின் வேலை விவரம்',
+  payPerShift:'ஒரு ஷிப்ட்டுக்கான கட்டணம்',pastWks:'வாராந்திர சுருக்கம்',editWork:'வேலை விவரம் திருத்து',dayWork:'நாளின் வேலை விவரம்',
   foodCost:'உணவுச் செலவு (ரூ.)',hostelCost:'விடுதிச் செலவு (ரூ.)',dayNet:'நாளின் வருமானம்',
   errDate:'சரியான திகதியைத் தேர்ந்தெடுக்கவும்',errShifts:'ஷிப்ட் எண்ணிக்கையை உள்ளிடவும்',errNegCost:'செலவுகள் 0 க்கு குறைவாக இருக்க முடியாது',
   delDayQ:'இந்த நாளை அழிக்கவா?',amtRs:'தொகை (ரூ.)',rateHint:'புதிதாக சேர்க்கும் நாட்களுக்கு மட்டுமே பொருந்தும்.',
@@ -237,8 +241,10 @@ const TR={
   shiftsCnt:'Shifts',totAmt:'Gross Total',foodHostel:'Food + Hostel',wkIncome:'Weekly Net',
   payDay:'Payday (Thursday)',dailyDet:'Daily Details',
   tapHint:'(Tap to add / edit)',shiftLbl:'Shifts',notEntered:'Not entered',
+  shPickLbl:'Select Shift(s) Worked',
+  sh_m:'☀️ Morning (6AM – 2PM)',sh_e:'🌤️ Evening (2PM – 10PM)',sh_n:'🌙 Night (10PM – 6AM)',
   foodLbl:'Food',hostelLbl:'Hostel',totShort:'Total',addTodayWork:"＋ Add Today's Work",
-  payPerShift:'Pay per Shift',pastWks:'Past Weeks',editWork:'Edit Work Details',dayWork:'Daily Work Details',
+  payPerShift:'Pay per Shift',pastWks:'Weekly Summary',editWork:'Edit Work Details',dayWork:'Daily Work Details',
   foodCost:'Food Cost (Rs.)',hostelCost:'Hostel Cost (Rs.)',dayNet:"Day's Net",
   errDate:'Select a valid date',errShifts:'Enter number of shifts',errNegCost:'Costs cannot be less than 0',
   delDayQ:'Delete this day?',amtRs:'Amount (Rs.)',rateHint:'Applies only to newly added days.',
@@ -324,9 +330,12 @@ const DI=[['💼','වැටුප'],['🏪','ව්‍යාපාර ආදා
 const DE=[['🍚','ආහාර'],['🏠','නිවාස වියදම්'],['🚗','ප්‍රවාහන'],['⚡','විදුලි බිල්'],['💧','ජල බිල්'],['📱','දුරකථන බිල්'],['🏥','සෞඛ්‍ය'],['🎓','අධ්‍යාපන'],['🛒','භාණ්ඩ මිලදී ගැනීම්'],['👨‍👩‍👧','පවුලේ වියදම්'],['💳','ණය ගෙවීම්'],['🎁','වෙනත් වියදම්']];
 const EM=['💼','🏪','➕','📈','💰','🍚','🏠','🚗','⚡','💧','📱','🏥','🎓','🛒','👨‍👩‍👧','💳','🎁','☕','🍽️','⛽','🚌','👕','🎬','✈️','🐶','🧾','🙏','💊','📚','🎮','🛠️','🌾','🏦','💵','🪙','🎉','🧴','🚿','📦','⭐'];
 
+const dedupWork=arr=>{const m={};(Array.isArray(arr)?arr:[]).forEach(w=>{if(!w||!w.date)return;const p=m[w.date];if(!p||String(w.id||'')>String(p.id||''))m[w.date]=w});return Object.values(m)};
+
 let S=null;try{S=JSON.parse(localStorage.getItem('mm1'))}catch(e){}
 if(!S||!S.tx||!S.cats){S={tx:[],theme:'auto',lang:'si',cats:[...DI.map((c,k)=>({id:'i'+k,type:'i',icon:c[0],name:c[1],color:COL[k]})),...DE.map((c,k)=>({id:'e'+k,type:'e',icon:c[0],name:c[1],color:COL[k]}))]}}
 if(!Array.isArray(S.notes))S.notes=[];if(!Array.isArray(S.work))S.work=[];
+const _wLen=S.work.length;S.work=dedupWork(S.work);
 if(!TR[S.lang])S.lang='si';
 
 const L=()=>TR[S.lang]?S.lang:'si';
@@ -337,6 +346,7 @@ const fmt=n=>t('cur')+(+n).toLocaleString('en-US',{minimumFractionDigits:2,maxim
 
 const saveLocalOnly=()=>{try{localStorage.setItem('mm1',JSON.stringify(S))}catch(e){}};
 const save=()=>{saveLocalOnly();if(window.FB)window.FB.onLocalSave()};
+if(S.work.length!==_wLen){saveLocalOnly();try{localStorage.setItem('mm1_dirty','1')}catch(e){}}
 const C=id=>S.cats.find(c=>c.id===id)||{id:'',icon:'❓',name:'—',color:'#888'};
 let V='home',R={k:'month',f:'',t:''},Q={q:'',c:'',a:''},GV='day';
 const RN_KEYS=[['today','rToday'],['yest','rYest'],['w7','rW7'],['month','rMonth'],['lm','rLm'],['year','rYear'],['cu','rCu']];
@@ -510,33 +520,37 @@ const RATE=()=>+S.wrate>0?+S.wrate:1900;
 const addD=(ds,n)=>{const x=P(ds);x.setDate(x.getDate()+n);return ymd(x)};
 const wStart=ds=>addD(ds,-((P(ds).getDay()+2)%7));
 const wc=w=>{const g=(+w.shifts||0)*(+w.rate||1900),c=(+w.food||0)+(+w.hostel||0);return{g,c,n:g-c}};
-let WS=wStart(today()),WID=null,WR=1900;
-function work(){const we=addD(WS,6),m={};S.work.forEach(w=>m[w.date]=w);let sh=0,g=0,c=0;const WD=WD_ALL[L()];
+let WS=wStart(today()),WID=null,WR=1900,WSH=[];
+function work(){const we=addD(WS,6),cleanW=dedupWork(S.work),m={};cleanW.forEach(w=>m[w.date]=w);let sh=0,g=0,c=0;const WD=WD_ALL[L()],curWk=wStart(today());
  const rows=[...Array(7)].map((_,k)=>addD(WS,k)).map(d=>{const w=m[d];let r=null;if(w){r=wc(w);sh+=+w.shifts;g+=r.g;c+=r.c}
-  return`<div class="row" onclick="openWork('${d}')" style="cursor:pointer"><div class="gr"><b>${WD[P(d).getDay()]}</b><small>${d}${w?' · '+t('shiftLbl')+' '+w.shifts+' × '+fmt(w.rate):' · '+t('notEntered')}</small>${w?'<small>'+t('foodLbl')+' '+fmt(w.food)+' · '+t('hostelLbl')+' '+fmt(w.hostel)+'</small>':''}</div><div style="text-align:right">${w?'<div class="amt '+(r.n<0?'e':'bl')+'">'+fmt(r.n)+'</div><small>'+t('totShort')+' '+fmt(r.g)+'</small>':'<span class="mu" style="font-size:20px">＋</span>'}</div></div>`}).join('');
- const wk={};S.work.forEach(w=>{const k=wStart(w.date);wk[k]=(wk[k]||0)+wc(w).n});const ks=Object.keys(wk).sort().reverse().slice(0,8);
+  const shBadge=(w&&Array.isArray(w.shiftTypes)&&w.shiftTypes.length)?w.shiftTypes.map(k=>t('sh_'+k)).join(' · '):'';
+  return`<div class="row" onclick="openWork('${d}')" style="cursor:pointer"><div class="gr"><b>${WD[P(d).getDay()]}</b>${shBadge?`<div class="note">${shBadge}</div>`:''}<small>${d}${w?' · '+t('shiftLbl')+' '+w.shifts+' × '+fmt(w.rate):' · '+t('notEntered')}</small>${w?'<small>'+t('foodLbl')+' '+fmt(w.food)+' · '+t('hostelLbl')+' '+fmt(w.hostel)+'</small>':''}</div><div style="text-align:right">${w?'<div class="amt '+(r.n<0?'e':'bl')+'">'+fmt(r.n)+'</div><small>'+t('totShort')+' '+fmt(r.g)+'</small>':'<span class="mu" style="font-size:20px">＋</span>'}</div></div>`}).join('');
+ const wk={};cleanW.forEach(w=>{const k=wStart(w.date);wk[k]=(wk[k]||0)+wc(w).n});const ks=Object.keys(wk).sort().reverse().slice(0,8);
  return`<h1>${t('workTitle')} <small>${t('workSub')}</small></h1><p class="mu">${t('workDesc')}</p>
  <div class="card"><div class="two" style="align-items:center"><button class="btn bg" onclick="WS=addD(WS,-7);go()">${t('prevWk')}</button><button class="btn bg" onclick="WS=addD(WS,7);go()">${t('nextWk')}</button></div>
- <p style="text-align:center;margin:10px 0 0"><b>${WS} → ${we}</b>${WS!==wStart(today())?` <button class="chip" onclick="WS=wStart(today());go()">${t('thisWk')}</button>`:''}</p></div>
+ <p style="text-align:center;margin:10px 0 0"><b>${WS} → ${we}</b>${WS!==curWk?` <button class="chip" onclick="WS=wStart(today());go()">${t('thisWk')}</button>`:''}</p></div>
  <div class="grid"><div class="card"><small>${t('shiftsCnt')}</small><div class="big">${sh}</div></div><div class="card"><small>${t('totAmt')}</small><div class="big i" style="font-size:17px">${fmt(g)}</div></div>
  <div class="card"><small>${t('foodHostel')}</small><div class="big e" style="font-size:17px">${fmt(c)}</div></div><div class="card bal"><small>${t('wkIncome')}</small><div class="big" style="font-size:17px">${fmt(g-c)}</div></div>
  <div class="card full"><small>${t('payDay')}</small><div><b>${we}</b></div></div></div>
  <h2>${t('dailyDet')} <small>${t('tapHint')}</small></h2><div class="card">${rows}</div>
  <button class="btn bi noprint" onclick="openWork(today())">${t('addTodayWork')}</button>
  <div class="card" style="margin-top:10px"><div class="row" style="border:0;padding:0"><div class="gr"><small>${t('payPerShift')}</small><b>${fmt(RATE())}</b></div><button class="ib" onclick="rateM()">✏️</button></div></div>
- ${ks.length?`<h2>${t('pastWks')}</h2><div class="card">`+ks.map(k=>`<div class="row" onclick="WS='${k}';go();scrollTo(0,0)" style="cursor:pointer"><div class="gr"><b>${k} → ${addD(k,6)}</b></div><div class="amt ${wk[k]<0?'e':'bl'}">${fmt(wk[k])}</div></div>`).join('')+'</div>':''}`}
-function openWork(d){const ex=S.work.find(x=>x.date===d),w=ex||{shifts:'',food:'',hostel:''};WID=ex?ex.id:null;WR=ex?ex.rate:RATE();
+ ${ks.length?`<h2>${t('pastWks')}</h2><div class="card">`+ks.map(k=>`<div class="row" onclick="WS='${k}';go();scrollTo(0,0)" style="cursor:pointer"><div class="gr"><b>${k} → ${addD(k,6)}</b>${k===curWk?` <small class="bl">(${t('thisWk')})</small>`:''}</div><div class="amt ${wk[k]<0?'e':'bl'}">${fmt(wk[k])}</div></div>`).join('')+'</div>':''}`}
+function openWork(d){const ex=dedupWork(S.work).find(x=>x.date===d),w=ex||{shifts:'',food:'',hostel:'',shiftTypes:[]};WID=ex?ex.id:null;WR=ex?ex.rate:RATE();WSH=Array.isArray(w.shiftTypes)?[...w.shiftTypes]:[];
  modal(`<h2 style="margin-top:0">${ex?t('editWork'):t('dayWork')}</h2><label>${t('dateLbl')}</label><input id="wd" type="date" value="${d}">
+ <label>${t('shPickLbl')}</label>
+ <div class="cg" style="flex-direction:column;margin-bottom:4px">${['m','e','n'].map(k=>`<button type="button" data-sh="${k}" class="cc ${WSH.includes(k)?'on':''}" style="text-align:left;padding:9px 12px" onclick="togShift('${k}')">${t('sh_'+k)}</button>`).join('')}</div>
  <label>${t('shiftsCnt')}</label><input id="ws" type="number" inputmode="decimal" min="0" step="0.5" value="${w.shifts}" oninput="wcalc()" placeholder="0">
  <label>${t('foodCost')}</label><input id="wf" type="number" inputmode="decimal" min="0" step="0.01" value="${w.food}" oninput="wcalc()" placeholder="0.00">
  <label>${t('hostelCost')}</label><input id="wh" type="number" inputmode="decimal" min="0" step="0.01" value="${w.hostel}" oninput="wcalc()" placeholder="0.00">
  <div class="card" id="wp" style="margin-top:12px"></div><div class="err" id="er"></div>
  <div class="two"><button class="btn bg" onclick="xclose()">${t('cancel')}</button><button class="btn bi" onclick="saveWork()">${t('save')}</button></div>${ex?`<button class="btn bg" style="margin-top:8px;color:var(--r)" onclick="delWork()">🗑️ ${t('del')}</button>`:''}`);wcalc()}
+function togShift(k){const i=WSH.indexOf(k);if(i>=0)WSH.splice(i,1);else WSH.push(k);document.querySelectorAll('[data-sh]').forEach(b=>b.classList.toggle('on',WSH.includes(b.dataset.sh)));$('#ws').value=WSH.length;wcalc()}
 function wcalc(){const sh=parseFloat($('#ws').value)||0,f=parseFloat($('#wf').value)||0,h=parseFloat($('#wh').value)||0,g=sh*WR,n=g-f-h;
  $('#wp').innerHTML=`<div class="row"><span>${t('totAmt')} (${sh} × ${fmt(WR)})</span><b class="i" style="margin-left:auto">${fmt(g)}</b></div><div class="row"><span>${t('foodHostel')}</span><b class="e" style="margin-left:auto">− ${fmt(f+h)}</b></div><div class="row"><span><b>${t('dayNet')}</b></span><b class="${n<0?'e':'bl'}" style="margin-left:auto">${fmt(n)}</b></div>`}
 function saveWork(){const d=$('#wd').value,sh=parseFloat($('#ws').value),f=parseFloat($('#wf').value)||0,h=parseFloat($('#wh').value)||0,er=m=>{$('#er').textContent=m};
  if(!d||isNaN(P(d)))return er(t('errDate'));if(!isFinite(sh)||sh<0)return er(t('errShifts'));if(f<0||h<0)return er(t('errNegCost'));
- S.work=S.work.filter(x=>x.id!==WID&&x.date!==d);S.work.push({id:WID||uid(),date:d,shifts:sh,rate:WR,food:Math.round(f*100)/100,hostel:Math.round(h*100)/100});WS=wStart(d);save();xclose();go()}
+ S.work=dedupWork(S.work).filter(x=>x.id!==WID&&x.date!==d);S.work.push({id:WID||uid(),date:d,shifts:sh,shiftTypes:[...WSH],rate:WR,food:Math.round(f*100)/100,hostel:Math.round(h*100)/100});WS=wStart(d);save();xclose();go()}
 function delWork(){const id=WID;modal(`<h2 style="margin-top:0">${t('delDayQ')}</h2><div class="two"><button class="btn bg" onclick="xclose()">${t('no')}</button><button class="btn be" onclick="S.work=S.work.filter(x=>x.id!=='${id}');save();xclose();go()">${t('del')}</button></div>`)}
 function rateM(){modal(`<h2 style="margin-top:0">${t('payPerShift')}</h2><label>${t('amtRs')}</label><input id="wr" type="number" inputmode="decimal" min="1" step="1" value="${RATE()}"><p class="mu">${t('rateHint')}</p><div class="err" id="er"></div><div class="two"><button class="btn bg" onclick="xclose()">${t('cancel')}</button><button class="btn bi" onclick="saveRate()">${t('save')}</button></div>`)}
 function saveRate(){const v=parseFloat($('#wr').value);if(!isFinite(v)||v<=0)return $('#er').textContent=t('errValidAmt');S.wrate=v;save();xclose();go()}
@@ -611,14 +625,15 @@ function expCSV(){const[a,b]=rng(),r=[CSV_HDR[L()],...inR(a,b).sort((x,y)=>x.dat
 function cp(){const tb=$('#tb');tb.select();try{navigator.clipboard.writeText(tb.value)}catch(e){document.execCommand('copy')}}
 function backup(){modal(`<h2 style="margin-top:0">${t('bakTitleM')}</h2><p class="mu">${t('bakModalDesc')}</p><textarea id="tb" readonly>${esc(JSON.stringify(S))}</textarea><div class="two" style="margin-top:8px"><button class="btn bg" onclick="cp()">${t('copy')}</button><button class="btn bg" onclick="xclose()">${t('close')}</button></div>`)}
 function restore(){modal(`<h2 style="margin-top:0">${t('resBtn')}</h2><p class="mu">${t('resModalDesc')}</p><textarea id="tb"></textarea><div class="err" id="er"></div><div class="two"><button class="btn bg" onclick="xclose()">${t('cancel')}</button><button class="btn bi" onclick="doRestore()">${t('resBtn')}</button></div>`)}
-function doRestore(){try{const o=JSON.parse($('#tb').value);if(!Array.isArray(o.tx)||!Array.isArray(o.cats))throw 0;S=o;if(!Array.isArray(S.notes))S.notes=[];if(!Array.isArray(S.work))S.work=[];if(!TR[S.lang])S.lang='si';save();applyTheme();applyLang();xclose();go()}catch(e){$('#er').textContent=t('badBak')}}
+function doRestore(){try{const o=JSON.parse($('#tb').value);if(!Array.isArray(o.tx)||!Array.isArray(o.cats))throw 0;S=o;if(!Array.isArray(S.notes))S.notes=[];S.work=dedupWork(S.work);if(!TR[S.lang])S.lang='si';save();applyTheme();applyLang();xclose();go()}catch(e){$('#er').textContent=t('badBak')}}
 window.MM={
  get:()=>S,
- set:v=>{S=v;if(!TR[S.lang])S.lang='si';saveLocalOnly();applyTheme();applyLang();go()},
+ set:v=>{S=v;if(!Array.isArray(S.notes))S.notes=[];S.work=dedupWork(S.work);if(!TR[S.lang])S.lang='si';saveLocalOnly();applyTheme();applyLang();go()},
  renderSync:()=>{document.querySelectorAll('[data-sync]').forEach(el=>{el.innerHTML=syncBar(el.dataset.sync==='full')})},
  closeModal:()=>{if(MO)xclose()},
  authErr:(m,ok)=>{const el=$('#er');if(el){el.style.color=ok?'var(--g)':'var(--r)';el.textContent=m}},
  t,
+ dedupWork,
  uidKey:'mm1_uid',
  dirtyKey:'mm1_dirty'
 };
@@ -684,7 +699,7 @@ if (configured) {
     tx: Array.isArray(s.tx) ? s.tx : [],
     cats: Array.isArray(s.cats) ? s.cats : [],
     notes: Array.isArray(s.notes) ? s.notes : [],
-    work: Array.isArray(s.work) ? s.work : [],
+    work: MM.dedupWork(s.work),
     theme: s.theme || 'auto',
     lang: s.lang || 'si',
     wrate: +s.wrate > 0 ? +s.wrate : 1900
@@ -695,6 +710,7 @@ if (configured) {
     const ids = new Set(cloud.map(x => x.id));
     return [...cloud, ...local.filter(x => x && x.id && !ids.has(x.id))];
   };
+  const mergeWork = (cloud = [], local = []) => MM.dedupWork([...cloud, ...local]);
   const hasUserItems = (s) => (s.tx?.length || 0) > 0 || (s.notes?.length || 0) > 0 || (s.work?.length || 0) > 0;
 
   const toFV = (v) => v === null ? { nullValue: null }
@@ -844,7 +860,7 @@ if (configured) {
           tx: mergeArr(cloud.tx, localS.tx),
           cats: mergeArr(cloud.cats, localS.cats),
           notes: mergeArr(cloud.notes, localS.notes),
-          work: mergeArr(cloud.work, localS.work),
+          work: mergeWork(cloud.work, localS.work),
           theme: localS.theme || cloud.theme || 'auto',
           lang: localS.lang || cloud.lang || 'si',
           wrate: +localS.wrate > 0 ? +localS.wrate : (+cloud.wrate > 0 ? +cloud.wrate : 1900)
@@ -869,7 +885,7 @@ if (configured) {
       tx: Array.isArray(cloud.tx) ? cloud.tx : [],
       cats: Array.isArray(cloud.cats) && cloud.cats.length ? cloud.cats : localS.cats,
       notes: Array.isArray(cloud.notes) ? cloud.notes : [],
-      work: Array.isArray(cloud.work) ? cloud.work : [],
+      work: MM.dedupWork(cloud.work),
       theme: cloud.theme || 'auto',
       lang: cloud.lang || localS.lang || 'si',
       wrate: +cloud.wrate > 0 ? +cloud.wrate : 1900
